@@ -287,15 +287,17 @@ $('.heroSocial').innerHTML=profiles.mahaska.map(([name,url],i)=>'<a href="'+url+
 $('#social').onclick=()=>show('Media sosial','Mahaska Aiden Wibisono',network('mahaska'));
 $('#downloads').onclick=()=>show('Dokumen PDF · Desember 2026','Download CV dan Portofolio','<div class="getpdf"><a href="CV_Mahaska_Aiden_Wibisono_2026.pdf" download>Unduh CV <span>1 halaman ↓</span></a><a href="Portofolio_Mahaska_Aiden_Wibisono_2026.pdf" download>Unduh portofolio <span>12 halaman ↓</span></a></div>');
 function quantumReport(){
- return `<details class="audit"><summary>Generos dan Generos Milk · Maret sampai Juni 2026</summary>
- <p>Pada April, estimasi omzet naik <b>26,8%</b> dibanding Maret saat anggaran turun <b>7,7%</b>. Setiap Rp1 anggaran setara dengan Rp1,10 estimasi omzet pada April, naik dari Rp0,80 pada Maret.</p>
- <table class="monthly"><caption>Anggaran sebelum PPN dan estimasi omzet dalam jutaan rupiah</caption><thead><tr><th>Bulan</th><th>Anggaran</th><th>Omzet</th><th>Rasio</th></tr></thead><tbody>
+ return `<section class="qcase"><strong>Generos &amp; Generos Milk</strong><small>Maret sampai Juni 2026</small>
+<div class="qstats"><div>Estimasi omzet<b>Rp475,55 juta</b></div><div>Rasio total<b>0,91x</b></div></div>
+<p>Rasio tertinggi tercapai pada April, dari 0,80x pada Maret menjadi <b>1,10x</b>. Estimasi omzet naik 26,8% saat anggaran turun 7,7%.</p>
+<details><summary>Lihat data per bulan</summary>
+<table class="monthly"><caption>Dalam juta rupiah. Anggaran sebelum PPN, omzet berupa estimasi.</caption><thead><tr><th>Bulan</th><th>Anggaran</th><th>Omzet</th><th>Rasio</th></tr></thead><tbody>
  <tr><td>Mar</td><td>256,79</td><td>205,88</td><td>0,80x</td></tr>
  <tr class="peak"><td>Apr</td><td>236,96</td><td>261,10</td><td>1,10x</td></tr>
  <tr><td>Mei</td><td>12,91</td><td>3,83</td><td>0,30x</td></tr>
  <tr><td>Jun</td><td>17,09</td><td>4,75</td><td>0,28x</td></tr></tbody>
  <tfoot><tr><th>Total</th><th>523,76</th><th>475,55</th><th>0,91x</th></tr></tfoot></table>
- </details>`;
+ </details></section>`;
 }
 function portfolioResults(){
  show('Kinerja iklan · 28 Desember 2026','Estimasi omzet portofolio',`
@@ -304,7 +306,7 @@ function portfolioResults(){
  <h3>PT Samudra Estetika Perkasa</h3><p>Derma Express Group · Kinerja perusahaan 2026</p>
  <p>Belanja iklan <b>Rp5.992.105.644</b><br>Omzet <b>Rp54.650.019.323</b><br>ROAS <b>9,12x</b></p>
  <p>Kontribusi ke total portofolio · September sampai Desember 2026<br><b>Rp29.326.987.323</b> omzet · <b>10,11x</b> ROAS</p>
- <h3>PT Quantum King Sulaiman</h3><p>Proyeksi omzet <b>Rp1.902.200.000</b><br>Rp118.887.500 per bulan × 16 bulan<br>Maret 2025 sampai Juni 2026</p>${quantumReport()}
+ <h3>PT Quantum King Sulaiman</h3><div class="qproj">Proyeksi omzet 16 bulan<b>Rp1.902.200.000</b><small>Maret 2025 sampai Juni 2026<br>Rata-rata Rp118.887.500 per bulan</small></div>${quantumReport()}
  <h3>PT Digi Herba Nusantara</h3><p>Proyeksi omzet tim <b>Rp36 miliar</b><br>Rp1 miliar per bulan × 36 bulan<br>Maret 2022 sampai Februari 2025<br>Dasar perhitungan Rp3 miliar dalam tiga bulan.</p></details>
  <details class="audit" open><summary>Freelance</summary>
  <p>Belanja iklan <b>Rp29.925.802</b><br>Omzet <b>Rp332.014.566</b><br>ROAS <b>11,09x</b></p>

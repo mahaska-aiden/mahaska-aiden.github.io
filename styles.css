@@ -457,3 +457,18 @@ nav button{color:var(--text);padding:10px 0}nav button:hover,#downloads{color:va
 .heroSocial{display:grid;grid-template-columns:repeat(2,max-content);gap:12px 24px;margin-top:24px}.heroSocial a{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--text);font-weight:500}.heroSocial a:hover{color:var(--blue)}.heroSocial .logo{width:21px}
 @media(max-width:1000px){.heroSocial a{font-size:.75rem}.heroSocial{gap:12px}}
 @media(max-width:760px){.heroSocial{justify-content:center;margin:20px auto 12px;grid-template-columns:repeat(2,minmax(0,1fr));max-width:400px;text-align:left}.heroSocial a{line-height:1.3;gap:6px}.heroSocial span{overflow-wrap:anywhere}}
+
+.qproj,.qcase{margin:16px 0;color:var(--text);line-height:1.5;font-size:.9rem;font-variant-numeric:tabular-nums}
+.qproj{border-left:3px solid var(--blue);padding:12px 16px;background:var(--bluefog);border-radius:0 12px 12px 0}
+.qproj b,.qcase strong,.qstats b{display:block;color:var(--ink);font-size:1.05rem}
+.qproj b{font-size:1.4rem;letter-spacing:-.04em}
+.qproj small,.qcase small{display:block;font-size:.84rem}
+.qcase{padding-top:18px;border-top:1px solid var(--stroke)}
+.qstats{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;margin:14px 0}
+.qstats div{padding:12px clamp(6px,2vw,14px);background:var(--bluefog);border-radius:12px;font-size:.8rem}
+.qstats b{color:var(--blue);font-size:clamp(.94rem,4vw,1.25rem);letter-spacing:-.035em}
+.qcase details{margin-top:12px}
+.qcase details summary{cursor:pointer;font-size:.88rem;color:var(--blue);font-weight:bold}
+.qcase .monthly{margin-bottom:0}
+.qcase .monthly caption{line-height:1.45}
+@media(max-width:480px){.qcase .monthly :is(td,th){padding:9px 2px}.qcase .monthly{font-size:.76rem}.qcase .monthly caption{font-size:.8rem}}
