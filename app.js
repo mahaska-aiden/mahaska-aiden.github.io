@@ -289,6 +289,7 @@ $('#downloads').onclick=()=>show('Dokumen PDF · Desember 2026','Download CV dan
 function quantumReport(){
  return `<section class="qcase"><strong>Generos &amp; Generos Milk</strong><small>Maret sampai Juni 2026</small>
 <div class="qstats"><div>Estimasi omzet<b>Rp475,55 juta</b></div><div>Rasio total<b>0,91x</b></div></div>
+<p>Untuk <b>meningkatkan omzet di Shopee</b>, kami mengintensifkan iklan di media sosial agar lebih banyak calon pembeli mengunjungi toko dan membeli produk Generos dan Generos Milk.</p>
 <p>Rasio tertinggi tercapai pada April, dari 0,80x pada Maret menjadi <b>1,10x</b>. Estimasi omzet naik 26,8% saat anggaran turun 7,7%.</p>
 <details><summary>Lihat data per bulan</summary>
 <table class="monthly"><caption>Dalam juta rupiah. Anggaran sebelum PPN, omzet berupa estimasi.</caption><thead><tr><th>Bulan</th><th>Anggaran</th><th>Omzet</th><th>Rasio</th></tr></thead><tbody>
