@@ -26,7 +26,13 @@
 <link rel="stylesheet" href="styles.css?v=2">
 <script>try{if(localStorage.getItem('maw-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
 <script defer src="data.js"></script><script defer src="catalog.js"></script><script defer src="app.js?v=2"></script>
-</head>
+<style>
+.mobileDocs{display:none}
+@media(max-width:940px){
+.mobileDocs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mobileDocs a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 12px;font-size:clamp(13px,3.5vw,15px);font-weight:650;color:var(--blue);border:1px solid currentColor;border-radius:24px;text-decoration:none}
+}
+</style></head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -84,6 +90,7 @@
 <a class="pill primary" href="#karier"><svg class="icon"><use href="#route"/></svg>Lihat perjalanan</a>
 <button class="pill glass results"><svg class="icon"><use href="#chart"/></svg>Lihat hasil</button>
 </div>
+<div class="mobileDocs"><a href="CV_Mahaska_Aiden_Wibisono_2026.pdf" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Unduh CV</a><a href="Portofolio_Mahaska_Aiden_Wibisono_2026.pdf" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Unduh Portofolio</a></div>
 <div class="heroSocial" aria-label="Media sosial Mahaska"></div>
 </div>
 <div class="scene">
